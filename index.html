@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تراث النوبة</title>
+<meta name="claude:search" content="موقع تعريفي بالعامية المصرية عن تراث النوبة وعاداتها وتقاليدها، مبني على أربع بوسترات: الرموز والأزياء والأنغام والحُلي. البوسترات متحركة، والضغط على أي عنصر فيها يطلّع معلومة عنه، وفيه طار وطنبور تعزفي عليهم وصوت وكويز صغير. ألوانه بيج وبرتقالي وأحمر طوبي وأزرق بترولي زي البوسترات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f2e4cf,#0f2730);--bg2:light-dark(#ead6b8,#14323d);--ink:light-dark(#1b3440,#f3e6d2);--soft:light-dark(#4a5a60,#c9bba6);
+--or:#e48a2a;--rd:#b23a2b;--tl:light-dark(#1f5068,#5aa3bf);--card:light-dark(#fbf3e6,#173a46)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Cairo,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lalezar,Cairo,sans-serif;font-weight:400;line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(44px,7vw,84px);color:var(--tl)}
+h2{font-size:clamp(34px,4.6vw,52px);color:var(--tl)}
+h3{font-size:24px}
+p{margin:0 0 1em;max-width:62ch}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.band{padding-block:clamp(40px,6vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:4px solid transparent;border-image:repeating-linear-gradient(90deg,var(--or) 0 24px,var(--rd) 24px 48px,var(--tl) 48px 72px) 4}
+nav .wrap{display:flex;align-items:center;gap:8px 18px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav b{font:28px Lalezar,sans-serif;color:var(--rd);margin-inline-end:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:700;padding:6px 2px}
+nav a:hover{color:var(--rd)}
+#snd{border:0;border-radius:99px;background:var(--tl);color:#fff;padding:8px 16px;min-height:44px;font-weight:700}
+#snd[aria-pressed=true]{background:var(--rd)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:clamp(32px,5vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}
+.hero p{font-size:19px}
+.lead{color:var(--rd);font:28px Lalezar,sans-serif;margin-bottom:.3em}
+.cta{display:inline-block;background:var(--rd);color:#fff;text-decoration:none;padding:12px 26px;border-radius:99px 99px 99px 99px;font-weight:700}
+.fan{position:relative;height:clamp(360px,48vw,600px)}
+.fan img{position:absolute;top:8%;width:44%;border-radius:10px;box-shadow:0 18px 40px rgba(40,20,0,.28);transition:transform .5s}
+.fan img:nth-child(1){right:0;--r:8deg;animation:fl 7s ease-in-out infinite}
+.fan img:nth-child(2){right:19%;top:2%;--r:2deg;animation:fl 8s -2s ease-in-out infinite;z-index:2}
+.fan img:nth-child(3){right:38%;top:5%;--r:-4deg;animation:fl 7.5s -4s ease-in-out infinite;z-index:3}
+.fan img:nth-child(4){right:56%;top:12%;--r:-10deg;animation:fl 9s -1s ease-in-out infinite;z-index:1}
+.fan img:hover{transform:translateY(-22px) rotate(0) scale(1.04);z-index:5}
+@keyframes fl{0%,100%{transform:rotate(var(--r)) translateY(0)}50%{transform:rotate(calc(var(--r) * .7)) translateY(-14px)}}
+.sun{position:absolute;width:min(60vw,640px);aspect-ratio:1;border-radius:50%;background:var(--or);opacity:.9;left:-14%;top:-30%;animation:sp 40s linear infinite}
+.sun::after{content:"";position:absolute;inset:18%;border-radius:50%;border:18px dashed light-dark(#f2e4cf,#0f2730);opacity:.35}
+@keyframes sp{to{transform:rotate(360deg)}}
+.hero .wrap{position:relative;z-index:1}
+
+/* triangles strip */
+.tri{height:34px;background:
+ conic-gradient(from 150deg at 50% 0,var(--or) 0 60deg,transparent 0) 0 0/36px 34px,
+ conic-gradient(from 150deg at 50% 0,var(--rd) 0 60deg,transparent 0) 12px 0/36px 34px,
+ conic-gradient(from 150deg at 50% 0,var(--tl) 0 60deg,transparent 0) 24px 0/36px 34px;
+ animation:mv 12s linear infinite}
+@keyframes mv{to{background-position:-360px 0,-348px 0,-336px 0}}
+
+/* intro facts */
+.intro{background:var(--tl);color:#f3e6d2}
+.intro h2{color:#f3e6d2}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;margin-top:28px}
+.facts div{background:rgba(255,255,255,.08);border-radius:120px 120px 14px 14px;padding:40px 22px 22px;text-align:center}
+.facts strong{display:block;font:44px Lalezar,sans-serif;color:var(--or);line-height:1}
+.facts span{display:block;margin-top:8px}
+.tl{display:grid;gap:10px;margin-top:30px}
+.tl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:start}
+.tl b{background:var(--or);color:#1b3440;border-radius:8px;padding:4px 8px;text-align:center}
+
+/* poster sections */
+.sec .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.sec.alt{background:var(--bg2)}
+.sec.alt .pf{order:2}
+.pf{position:relative;perspective:1000px}
+.pi{position:relative;border-radius:12px;overflow:hidden;box-shadow:0 24px 50px rgba(40,20,0,.3);transform-style:preserve-3d;transition:transform .2s ease-out;aspect-ratio:2480/3508;background:#e9d8be}
+.pi img{width:100%;height:100%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate;transform-origin:var(--o,50% 40%)}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+.pi::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,250,235,.38) 50%,transparent 65%);transform:translateX(-120%);animation:sh 6s ease-in-out infinite;pointer-events:none}
+@keyframes sh{0%,55%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.hot{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:3px solid #fff;background:var(--rd);color:#fff;font-weight:700;font-size:18px;line-height:1;z-index:3;box-shadow:0 0 0 0 rgba(178,58,43,.6);animation:pu 2.2s infinite}
+.hot::before{content:"";position:absolute;inset:-12px}
+.hot:hover{background:var(--or)}
+.hot.seen{background:var(--tl);animation:none}
+@keyframes pu{70%{box-shadow:0 0 0 14px rgba(178,58,43,0)}100%{box-shadow:0 0 0 0 rgba(178,58,43,0)}}
+.fx{position:absolute;pointer-events:none;z-index:2}
+.shp{position:absolute;pointer-events:none;z-index:-1;animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-18px) rotate(8deg)}}
+.spark{width:18px;height:18px;background:#fff8d6;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:tw 2.4s ease-in-out infinite;opacity:0}
+@keyframes tw{50%{opacity:1;transform:scale(1.3) rotate(45deg)}}
+.note{font-size:26px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.4);animation:nt 4s linear infinite;opacity:0}
+@keyframes nt{0%{opacity:0;transform:translate(0,0)}15%{opacity:1}100%{opacity:0;transform:translate(-30px,-160px) rotate(-20deg)}}
+.boat{animation:bt 5s ease-in-out infinite}
+.wave{width:70px;height:8px;border-radius:50%;border-top:3px solid rgba(255,255,255,.8);animation:wv 3s ease-in-out infinite}
+@keyframes wv{50%{transform:translateX(-12px);opacity:.3}}
+.sway .pi img{animation:sw 6s ease-in-out infinite alternate}
+@keyframes sw{from{transform:scale(1.02) rotate(-.6deg)}to{transform:scale(1.07) rotate(.6deg)}}
+.tag{display:inline-block;background:var(--or);color:#1b3440;border-radius:99px;padding:2px 14px;font-weight:700;margin-bottom:12px}
+.hint{color:var(--soft);font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:18px}
+.cards div{background:var(--card);border-radius:60px 60px 12px 12px;padding:24px 16px 14px;text-align:center}
+.cards b{display:block;color:var(--rd);font-size:18px}
+.cards span{font-size:15px;color:var(--soft);display:block;line-height:1.6}
+
+/* play */
+.play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px}
+.inst{background:var(--card);border-radius:16px;padding:20px}
+.inst h3{color:var(--rd)}
+#tar{width:min(220px,100%);aspect-ratio:1;border-radius:50%;border:14px solid #8a4b22;background:radial-gradient(#f3dcb4,#d9b27c);display:grid;place-items:center;margin:8px auto;font-weight:700;color:#5b3416;transition:transform .08s;border-style:double}
+#tar.hit{transform:scale(.94)}
+.str{display:grid;gap:10px}
+.str button{height:44px;border:0;border-radius:8px;background:linear-gradient(90deg,#8a4b22,#c8843f);color:#fff;font-weight:700;position:relative}
+.str button.hit{animation:vib .3s}
+@keyframes vib{25%{transform:translateX(3px)}75%{transform:translateX(-3px)}}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;justify-content:center}
+.ctl button{border:2px solid var(--tl);background:transparent;color:var(--ink);border-radius:99px;padding:8px 16px;min-height:44px;font-weight:700}
+.ctl button[aria-pressed=true]{background:var(--tl);color:#fff}
+
+/* customs */
+.cust{background:var(--rd);color:#f8ead6}
+.cust h2{color:#f8ead6}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.steps div{background:rgba(0,0,0,.16);border-radius:14px;padding:20px}
+.steps h3{color:#ffc27a}
+.steps p{font-size:16px;margin:0}
+
+/* quiz */
+.quiz{max-width:760px;margin-inline:auto;text-align:center}
+#q{background:var(--card);border-radius:18px;padding:26px;margin-top:18px}
+#q h3{font-family:Cairo,sans-serif;font-weight:700;font-size:21px;line-height:1.5}
+.opts{display:grid;gap:10px;margin-top:16px}
+.opts button{min-height:48px;border:2px solid var(--tl);border-radius:12px;background:transparent;color:var(--ink);font-weight:600;padding:8px 14px}
+.opts button.ok{background:#2f7d4f;border-color:#2f7d4f;color:#fff}
+.opts button.no{background:var(--rd);border-color:var(--rd);color:#fff}
+#qf{min-height:1.8em;margin-top:12px;font-weight:700}
+#qn{margin-top:8px;border:0;background:var(--or);color:#1b3440;border-radius:99px;padding:10px 26px;font-weight:700;min-height:44px}
+
+footer{background:var(--tl);color:#f3e6d2;text-align:center}
+footer p{margin-inline:auto}
+.small{font-size:14px;opacity:.85}
+
+/* popup */
+#pop{position:fixed;inset-inline:max(16px,calc(50% - 300px));bottom:16px;z-index:50;background:var(--card);color:var(--ink);border-radius:18px;padding:20px 22px 18px;box-shadow:0 20px 60px rgba(0,0,0,.35);border-top:8px solid var(--or);transform:translateY(130%);transition:transform .35s cubic-bezier(.2,.9,.3,1.2);max-height:60vh;overflow:auto}
+#pop.on{transform:none}
+#pop h3{color:var(--rd);margin-inline-end:44px}
+#pop p{margin:0;font-size:16px}
+#px{position:absolute;top:10px;left:10px;width:44px;height:44px;border:0;border-radius:50%;background:var(--bg2);color:var(--ink);font-size:22px}
+
+@media(max-width:820px){
+ .hero .wrap,.sec .wrap,.play{grid-template-columns:minmax(0,1fr)}
+ .sec.alt .pf{order:0}
+ .pf{max-width:480px;margin-inline:auto;width:100%}
+ .fan{height:min(92vw,420px)}
+ nav a{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <b>تراث النوبة</b>
+ <a href="#symbols">الرموز</a><a href="#costumes">الأزياء</a><a href="#music">الأنغام</a><a href="#jewelry">الحُلي</a><a href="#customs">العادات</a><a href="#quiz">اختبري نفسك</a>
+ <button id="snd" aria-pressed="false">🔈 شغّل الصوت</button>
+</div></nav>
+
+<header class="hero band">
+ <div class="sun" aria-hidden="true"></div>
+ <div class="wrap">
+  <div>
+   <div class="lead">أهلًا بيك في النوبة</div>
+   <h1>تراث النوبة<br>لكل حاجة حكاية</h1>
+   <p>بلد على النيل ما بين أسوان وشمال السودان، بيوتها ملونة، وأغانيها بتتحفظ من غير ما تتكتب، وكل رسمة على حيطة فيها معنى. تعالى نلف عليها سوا من خلال أربع بوسترات، واضغط على أي دايرة حمرا في البوستر عشان تعرف حكاية الحاجة اللي جنبها.</p>
+   <a class="cta" href="#about">يلا نبدأ الرحلة</a>
+  </div>
+  <div class="fan" aria-hidden="true">
+   <img src="jewelry.webp" alt="">
+   <img src="music.webp" alt="">
+   <img src="costumes.webp" alt="">
+   <img src="symbols.webp" alt="">
+  </div>
+ </div>
+</header>
+<div class="tri" aria-hidden="true"></div>
+
+<section class="intro band" id="about"><div class="wrap">
+ <h2>النوبة في دقيقة</h2>
+ <p>النوبيين من أقدم الشعوب اللي عاشت على النيل. زمان كان فيه ممالك نوبية كبيرة زي مملكة كوش، وملوكها حكموا مصر كلها في الأسرة الخمسة وعشرين وكانوا بيتسموا "الفراعنة السود". النهارده النوبة المصرية متوزعة بين أسوان وكوم أمبو، ولسه أهلها شايلين لغتهم وأغانيهم وعاداتهم.</p>
+ <div class="facts">
+  <div><strong>لغتين</strong><span>في النوبة المصرية: الكنزية والفاديجا، وبتتورث بالكلام من جيل لجيل</span></div>
+  <div><strong>+٢٥٠٠ سنة</strong><span>من وقت ما ملوك كوش حكموا مصر في الأسرة ٢٥ (حوالي)</span></div>
+  <div><strong>١٩٦٣</strong><span>بداية التهجير الكبير بسبب بناء السد العالي</span></div>
+ </div>
+ <div class="tl">
+  <div><b>١٩٠٢</b><span>بناء خزان أسوان، والمية بدأت تغرق قرى نوبية، واتعلّى تاني سنة ١٩١٢ و١٩٣٣.</span></div>
+  <div><b>١٩٦٠</b><span>بداية بناء السد العالي.</span></div>
+  <div><b>١٩٦٣–١٩٦٤</b><span>تهجير أهالي النوبة لقرى جديدة في كوم أمبو اتسمت "نصر النوبة"، وأرضهم القديمة غرقت تحت بحيرة ناصر.</span></div>
+  <div><b>النهارده</b><span>قرى زي غرب سهيل في أسوان بقت مقصد للسياحة، وبتحكي التراث بألوانها وأكلها وأغانيها.</span></div>
+ </div>
+</div></section>
+
+<section class="sec band" id="symbols"><div class="wrap">
+ <div class="pf" data-p="symbols"></div>
+ <div>
+  <span class="tag">رموز النوبة</span>
+  <h2>لكل رمز حكاية</h2>
+  <p>البيت النوبي مش مجرد حيطان. القبة بتخلي البيت ساقع في الصيف، والألوان والرسومات على الحيطان بتقولك مين ساكن هنا وفرحان بإيه. حتى الطبق الخوص المتعلق على الحيطة ليه وظيفة وليه معنى.</p>
+  <p class="hint">اضغط على الدواير الحمرا اللي على البوستر.</p>
+  <div class="cards">
+   <div><b>المثلث</b><span>أشهر زخرفة نوبية، وبيقولوا إنه بيرمز للجبل والحماية</span></div>
+   <div><b>اللون الأزرق</b><span>لون النيل والسما، ومنتشر على الأبواب والشبابيك</span></div>
+   <div><b>النخلة</b><span>رزق وضل وأكل، ومنها بيتعمل الخوص والحبال</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec alt band sway" id="costumes"><div class="wrap">
+ <div class="pf" data-p="costumes"></div>
+ <div>
+  <span class="tag">أزياء النوبة</span>
+  <h2>خيوط بتحكي حكايتنا</h2>
+  <p>اللبس النوبي فيه هوية واضحة: الستات بيلبسوا "الجرجار"، فستان أسود طويل خفيف بيتجرّ على الأرض وبيتلبس فوق فستان ملون. والرجالة بالجلابية البيضا الواسعة والعمّة اللي بتحمي من الشمس. وفي الأفراح الألوان بتفرقع والتطريز بيبان.</p>
+  <div class="cards">
+   <div><b>الجرجار</b><span>ديله الطويل بيمسح أثر الرجل على الرمل، وده من أشهر الحكايات عنه</span></div>
+   <div><b>الجلابية البيضا</b><span>لون فاتح يعكس الشمس، وقماش واسع يدخّل الهوا</span></div>
+   <div><b>التطريز</b><span>نفس المثلثات والخطوط اللي على البيوت، بس بالخيط</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec band" id="music"><div class="wrap">
+ <div class="pf" data-p="music"></div>
+ <div>
+  <span class="tag">أنغام النوبة</span>
+  <h2>كل آلة وراها حكاية</h2>
+  <p>المزيكا النوبية معمولة على السلم الخماسي، يعني خمس نغمات بس، وده اللي مدّيها الطعم المميز اللي تعرفه من أول ما تسمعه. الطار هو قلب الإيقاع، والكف والتصفيق الجماعي جزء من الأغنية نفسها مش مجرد تشجيع.</p>
+  <p>ومن النوبة طلعت أسماء كبيرة زي أحمد منيب وحمزة علاء الدين وعلي حسن كوبان، ومحمد منير اللي جذوره نوبية ونقل الروح دي لكل مصر.</p>
+ </div>
+ </div>
+ <div class="wrap play">
+  <div class="inst">
+   <h3>دُق على الطار</h3>
+   <p class="hint">اضغط على الطار (أو حرف المسافة على الكيبورد)، أو شغّل الإيقاع وخليه يدق لوحده.</p>
+   <button id="tar" aria-label="دُق على الطار">دُم</button>
+   <div class="ctl"><button id="loop" aria-pressed="false">شغّل إيقاع نوبي</button></div>
+  </div>
+  <div class="inst">
+   <h3>اعزف على الطنبور</h3>
+   <p class="hint">الخمس أوتار دول هم السلم الخماسي. جرّب تعزف أي ترتيب، هتلاقيه طالع نوبي.</p>
+   <div class="str" id="str"></div>
+   <div class="ctl"><button id="tune">اسمع لحن قصير</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec alt band" id="jewelry"><div class="wrap">
+ <div class="pf" data-p="jewelry"></div>
+ <div>
+  <span class="tag">حُلي النوبة</span>
+  <h2>زينة بتحكي هوية</h2>
+  <p>الحُلي عند الست النوبية مش بس زينة، دي هوية وأمان. الدهب والفضة بيتلبسوا في المناسبات وبيتورثوا من الأم لبنتها، وكل قطعة فيها نفس الأشكال اللي هتلاقيها على البيوت والهدوم: مثلثات ونقط وخطوط.</p>
+  <div class="cards">
+   <div><b>العقد بالعملات</b><span>عملات متعلقة جنب بعض، بتلمع وبترن مع الحركة</span></div>
+   <div><b>الحلق المثلث</b><span>نفس مثلث الحيطان، بس بقى حلق</span></div>
+   <div><b>الخرز الملون</b><span>أحمر وأزرق وأصفر، نفس ألوان النوبة كلها</span></div>
+  </div>
+ </div>
+</div></section>
+
+<div class="tri" aria-hidden="true"></div>
+<section class="cust band" id="customs"><div class="wrap">
+ <h2>عادات وتقاليد</h2>
+ <p>اللي يزور النوبة بيرجع بحاجة واحدة أكتر من أي حاجة: إحساس إنه كان في بيته. دي شوية من العادات اللي عاشت مع النوبيين لحد النهارده.</p>
+ <div class="steps">
+  <div><h3>الفرح النوبي</h3><p>زمان كان الفرح بياخد أيام، والبلد كلها بتشارك: ده يجيب أكل، وده يفرش، والستات يغنوا على الطار. الفرح هنا فرح الكل مش فرح عيلة واحدة.</p></div>
+  <div><h3>ليلة الحنة</h3><p>ليلة مخصوصة قبل الفرح، الحنة بتتحط للعروسة والعريس وسط أغاني وزغاريط ورقص جماعي.</p></div>
+  <div><h3>الكرم والضيافة</h3><p>الباب مفتوح، والضيف لازم يشرب ويتغدى. وفي القرى زمان الأكل كان بيتحط في طبق الخوص ويتشال لأي حد يعدّي.</p></div>
+  <div><h3>النيل والبركة</h3><p>النيل عند النوبيين حياة. من العادات القديمة إن العريس أو المولود ينزل يتغسل في النيل عشان البركة.</p></div>
+  <div><h3>إيد واحدة</h3><p>البيوت زمان كانت بتتبني بمساعدة الجيران، والحزن والفرح بيتقسموا على الكل، وده اسمه عندهم روح الجماعة.</p></div>
+  <div><h3>الحكاية بالكلام</h3><p>اللغة النوبية مش بتتكتب في الحياة اليومية، عشان كده الأغاني والحواديت هي اللي شايلة التاريخ من جيل لجيل.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="quiz"><div class="quiz">
+ <h2>اختبري نفسك</h2>
+ <p style="margin-inline:auto">خمس أسئلة سريعة، شوفي فاكرة إيه من الرحلة.</p>
+ <div id="q" aria-live="polite"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+ <h2 style="color:#f3e6d2">تراث النوبة</h2>
+ <p>النوبة مش مكان على الخريطة وبس، دي ذاكرة بتتغنى وتترسم وتتلبس. اتعرفنا عليها من خلال أربع بوسترات: الرموز، والأزياء، والأنغام، والحُلي.</p>
+ <p class="small">مشروع جامعي تعريفي بتراث النوبة. المعلومات تعريفية ومبسطة.</p>
+</div></footer>
+
+<div id="pop" role="dialog" aria-modal="false" aria-labelledby="pt"><button id="px" aria-label="اقفل">×</button><h3 id="pt"></h3><p id="pd"></p></div>
+
+<script>
+{
+const NMS={symbols:'رموز النوبة',costumes:'أزياء النوبة',music:'أنغام النوبة',jewelry:'حُلي النوبة'};
+const P={
+ symbols:{o:'50% 45%',h:[
+  [36,30,'النخلة','النخلة في النوبة هي الكنز: البلح أكل، والسعف بيتعمل منه الخوص والأطباق والحصير، والجريد بيتعمل منه سقف وأسرّة، وضلها الراحة الوحيدة في عز الحر.'],
+  [52,20,'الشمس','الشمس في النوبة قوية جدًا، وعشان كده البيوت مبنية بالطين السميك وبقباب، والشبابيك صغيرة عشان الحر يفضل برا.'],
+  [58,52,'البيت النوبي','بيوت واسعة بحوش في النص، حيطانها ملونة ومرسوم عليها نخل ومثلثات. وزمان كان فيه عادة تعليق تمساح محنط فوق الباب للحماية والهيبة.'],
+  [27,62,'طبق الخوص','بيتعمل باليد من سعف النخل المصبوغ بألوان زاهية. بيتعلق على الحيطة كزينة، وكمان كان بيغطي الأكل ويتقدم فيه الضيافة.'],
+  [35,72,'القُلّة والزير','الفخار بيبرّد المية من غير تلاجة، والزخارف المثلثة عليه نفس الزخارف اللي على البيوت.'],
+  [77,59,'المركب الشراعي','الفلوكة كانت وسيلة السفر والتجارة والصيد على النيل، ولحد النهارده بتنقل الزوار بين جزر أسوان.'],
+  [87,29,'المثلثات','أشهر رمز نوبي. بتلاقيه على الحيطان والهدوم والحُلي، وبيقولوا إنه بيرمز للجبل والقوة والحماية.']
+ ],fx:'boat'},
+ costumes:{o:'50% 40%',h:[
+  [52,31,'تطريز الصدر','فتحة الصدر متطرزة بخيوط ملونة على شكل مثلثات وخطوط، وكل نقشة بتتعمل باليد وممكن تاخد أيام.'],
+  [27,40,'الكُم الواسع','الأكمام الواسعة بتخلي الهوا يدخل، وده مهم جدًا في جو النوبة الحار.'],
+  [62,58,'الجرجار','الفستان النوبي الأشهر للستات: أسود وخفيف وطويل بيتجرّ وراها على الأرض، وبيتلبس فوق فستان ملون يبان من تحته.'],
+  [38,60,'النقشة الشمسية','الدايرة اللي حواليها أشعة بتتكرر في التطريز النوبي، وبتفكرك بالشمس اللي هي جزء من حياتهم كل يوم.'],
+  [89,48,'ألوان الفرح','الأحمر والبرتقالي والأزرق هما ألوان النوبة. في الأفراح الهدوم بتبقى أفتح وأزهى بكتير.']
+ ],fx:'wind'},
+ music:{o:'55% 55%',h:[
+  [55,60,'الطنبور','آلة وترية قديمة جدًا ليها خمس أوتار، متظبطة على السلم الخماسي. بيعزفوا عليها في السهرات والأفراح.'],
+  [79,59,'الطار','دف كبير من الجلد، وهو قلب الإيقاع النوبي. في الأفراح بيبقى فيه أكتر من طار بيدقوا مع بعض.'],
+  [68,68,'الشخشيخة','آلة إيقاع صغيرة جواها حبوب بترن مع الهز، وبتدي الإيقاع لمعة.'],
+  [45,72,'الكليم','الكليم المنسوج باليد بالألوان والمثلثات، وبيتفرش للضيوف وفي السهرات.'],
+  [25,48,'النيل','أغاني كتير نوبية بتتكلم عن النيل والقرى اللي غرقت والحنين للأرض القديمة.']
+ ],fx:'notes'},
+ jewelry:{o:'55% 50%',h:[
+  [55,46,'العقد الكبير','عقد فضة عريض بعملات متعلقة. العملات بترن مع الحركة وكانت كمان طريقة لحفظ الفلوس والقيمة.'],
+  [35,59,'الحلق المثلث','المثلث تاني! نفس رمز الحماية اللي على البيوت، بس المرة دي في الودن.'],
+  [74,57,'الغويشة العريضة','إسورة فضة عريضة منقوشة، وبتتلبس في المناسبات وبتتورث من الأم لبنتها.'],
+  [50,69,'الخرز الملون','الخرز الأحمر والأزرق والأصفر بيتعمل منه عقود وسبح، وهو نفس ألوان الزخرفة النوبية.'],
+  [28,47,'طبق الخوص','حتى في عرض الحُلي هتلاقي طبق الخوص، لأنه جزء من أي بيت نوبي.'],
+  [77,40,'القرية على النيل','البيوت الملونة على ضفة النيل هي المكان اللي الحُلي دي اتلبست فيه في الأفراح والمناسبات.']
+ ],fx:'spark'}
+};
+const FX={
+ boat:'<span class="fx wave" style="left:70%;top:66%"></span><span class="fx wave" style="left:74%;top:69%;animation-delay:-1.5s"></span>',
+ wind:'',
+ notes:[0,1,2,3].map(i=>`<span class="fx note" style="left:${48+i*6}%;top:56%;animation-delay:${-i}s">${'♪♫'[i%2]}</span>`).join(''),
+ spark:[[50,44],[60,49],[45,50],[33,61],[38,58],[72,55],[77,60],[55,55]].map(([x,y],i)=>`<span class="fx spark" style="left:${x}%;top:${y}%;animation-delay:${-i*.35}s"></span>`).join('')
+};
+const SH=['<svg width="60" height="52"><polygon points="30,0 60,52 0,52" fill="#e48a2a"/></svg>','<svg width="70" height="35"><path d="M0 35a35 35 0 0 1 70 0z" fill="#b23a2b"/></svg>','<svg width="44" height="38"><polygon points="22,0 44,38 0,38" fill="#1f5068"/></svg>'];
+document.querySelectorAll('.pf').forEach(pf=>{
+ const k=pf.dataset.p,d=P[k];
+ pf.innerHTML=`<span class="shp" style="top:-22px;right:-18px">${SH[0]}</span><span class="shp" style="bottom:-16px;left:-22px;animation-delay:-2s">${SH[1]}</span><span class="shp" style="top:40%;left:-28px;animation-delay:-4s">${SH[2]}</span>
+ <div class="pi" style="--o:${d.o}"><img src="${k}.webp" alt="بوستر ${NMS[k]}">${FX[d.fx]}${d.h.map((h,i)=>`<button class="hot" style="left:${h[0]}%;top:${h[1]}%" data-k="${k}" data-i="${i}" aria-label="${h[2]}">+</button>`).join('')}</div>`;
+ const pi=pf.querySelector('.pi');
+ pf.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=pi.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;pi.style.transform=`rotateY(${x*10}deg) rotateX(${-y*10}deg)`});
+ pf.addEventListener('pointerleave',()=>pi.style.transform='');
+});
+
+/* audio */
+let ac=null,on=false;
+const A=()=>{if(!ac){try{ac=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(ac&&ac.state==='suspended')ac.resume();return ac};
+const drum=(low)=>{const c=A();if(!c)return;const t=c.currentTime,o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.setValueAtTime(low?140:320,t);o.frequency.exponentialRampToValueAtTime(low?55:180,t+.18);g.gain.setValueAtTime(low?.9:.45,t);g.gain.exponentialRampToValueAtTime(.001,t+(low?.45:.15));o.connect(g).connect(c.destination);o.start(t);o.stop(t+.5);
+ const n=c.createBufferSource(),b=c.createBuffer(1,c.sampleRate*.08,c.sampleRate),ch=b.getChannelData(0);for(let i=0;i<ch.length;i++)ch[i]=(Math.random()*2-1)*(1-i/ch.length);n.buffer=b;const f=c.createBiquadFilter();f.type='bandpass';f.frequency.value=low?800:2500;const g2=c.createGain();g2.gain.value=low?.15:.3;n.connect(f).connect(g2).connect(c.destination);n.start(t)};
+const pluck=(fr,v=.5)=>{const c=A();if(!c)return;const sr=c.sampleRate,len=Math.floor(sr*1.6),b=c.createBuffer(1,len,sr),d=b.getChannelData(0),N=Math.floor(sr/fr);let buf=new Float32Array(N).map(()=>Math.random()*2-1);for(let i=0;i<len;i++){const j=i%N,nx=(j+1)%N;d[i]=buf[j];buf[j]=.996*.5*(buf[j]+buf[nx])}const s=c.createBufferSource(),g=c.createGain();g.gain.value=v;s.buffer=b;s.connect(g).connect(c.destination);s.start()};
+const SC=[196,220,247,294,330];/* G A B D E pentatonic */
+const NM=['صول','لا','سي','ري','مي'];
+const str=document.getElementById('str');
+str.innerHTML=SC.map((f,i)=>`<button data-i="${i}" aria-label="وتر ${NM[i]}">${NM[i]}</button>`).join('');
+str.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pluck(SC[b.dataset.i]);b.classList.remove('hit');void b.offsetWidth;b.classList.add('hit')});
+const tar=document.getElementById('tar');let alt=0;
+const hitTar=()=>{alt=(alt+1)%3;drum(alt!==2);tar.textContent=alt!==2?'دُم':'تَك';tar.classList.add('hit');setTimeout(()=>tar.classList.remove('hit'),90)};
+tar.addEventListener('click',hitTar);
+addEventListener('keydown',e=>{if(e.code==='Space'&&document.activeElement===tar){e.preventDefault();hitTar()}});
+/* loop: dum . tak dum . tak tak . */
+const PAT=[1,0,2,1,0,2,2,0];let lt=null,st=0;
+const loopBtn=document.getElementById('loop');
+const setLoop=v=>{clearInterval(lt);lt=null;loopBtn.setAttribute('aria-pressed',v);loopBtn.textContent=v?'وقّف الإيقاع':'شغّل إيقاع نوبي';if(v){A();st=0;lt=setInterval(()=>{const p=PAT[st++%8];if(p)drum(p===1);if(st%8===1&&Math.random()<.6)pluck(SC[Math.floor(Math.random()*5)],.25)},230)}};
+loopBtn.addEventListener('click',()=>setLoop(!lt));
+document.getElementById('tune').addEventListener('click',()=>{A();const m=[3,4,3,2,1,2,3,0,1,2,1,0];m.forEach((n,i)=>setTimeout(()=>pluck(SC[n],.45),i*280))});
+const snd=document.getElementById('snd');
+snd.addEventListener('click',()=>{on=!on;snd.setAttribute('aria-pressed',on);snd.textContent=on?'🔊 الصوت شغال':'🔈 شغّل الصوت';setLoop(on)});
+
+/* hotspots */
+const pop=document.getElementById('pop'),pt=document.getElementById('pt'),pd=document.getElementById('pd');
+document.addEventListener('click',e=>{const h=e.target.closest('.hot');if(!h)return;const d=P[h.dataset.k].h[+h.dataset.i];pt.textContent=d[2];pd.textContent=d[3];pop.classList.add('on');h.classList.add('seen');pluck(SC[(+h.dataset.i)%5],.35)});
+document.getElementById('px').addEventListener('click',()=>pop.classList.remove('on'));
+addEventListener('keydown',e=>{if(e.key==='Escape')pop.classList.remove('on')});
+
+/* quiz */
+const Q=[
+ ['أشهر رمز بيتكرر على البيوت والهدوم والحُلي النوبية هو...',['الدايرة','المثلث','النجمة'],1],
+ ['الفستان الأسود الطويل اللي بيتجرّ على الأرض اسمه...',['الجرجار','الملاية','العباية'],0],
+ ['المزيكا النوبية معمولة على سلم فيه كام نغمة؟',['سبعة','خمسة','تلاتة'],1],
+ ['التهجير الكبير للنوبيين حصل بسبب بناء...',['خزان أسوان بس','السد العالي','كوبري أسوان'],1],
+ ['طبق الخوص بيتعمل من...',['سعف النخل','الفخار','الفضة'],0]
+];
+let qi=0,sc=0;const qe=document.getElementById('q');
+const rq=()=>{if(qi>=Q.length){qe.innerHTML=`<h3>جبتي ${sc} من ${Q.length}</h3><p style="margin-inline:auto">${sc===5?'ما شاء الله، انتي نوبية من جوه!':sc>=3?'حلو جدًا، كده عارفة النوبة كويس.':'ارجعي لفي على البوسترات تاني وجربي.'}</p><button id="qn">جربي تاني</button>`;document.getElementById('qn').onclick=()=>{qi=0;sc=0;rq()};return}
+ const [t,o,a]=Q[qi];qe.innerHTML=`<p class="hint" style="margin-inline:auto">سؤال ${qi+1} من ${Q.length}</p><h3>${t}</h3><div class="opts">${o.map((x,i)=>`<button data-i="${i}">${x}</button>`).join('')}</div><div id="qf"></div>`;
+ qe.querySelector('.opts').onclick=e=>{const b=e.target.closest('button');if(!b||qe.querySelector('.ok'))return;const i=+b.dataset.i,bs=qe.querySelectorAll('.opts button');bs[a].classList.add('ok');if(i===a){sc++;qe.querySelector('#qf').textContent='صح كده!';pluck(SC[4],.4)}else{b.classList.add('no');qe.querySelector('#qf').textContent='قربتي، الإجابة الصح متعلّمة بالأخضر.';drum(true)}const n=document.createElement('button');n.id='qn';n.textContent=qi<Q.length-1?'السؤال اللي بعده':'شوفي النتيجة';n.onclick=()=>{qi++;rq()};qe.appendChild(n)}};
+rq();
+}
+</script>
+</body>
+</html>
